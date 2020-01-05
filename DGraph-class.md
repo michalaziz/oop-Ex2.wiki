@@ -1,10 +1,10 @@
 **DGraph class** represents a directional weighted graph.this class is the basis of a road-system or communication network
 
- in mind - and support a large number of nodes (over 100,000).
+in mind - and support a large number of nodes (over 100,000).
 
-In this class we used the **hashmap** data structure.
+In this class we used the **hashmap** data structure.this data structure is effective because it allows access to an 
 
-This data structure is effective because it allows access to an object in a complex o(1).
+object in a complex o(1).
 
 **We created 2 hashmap:**
 
