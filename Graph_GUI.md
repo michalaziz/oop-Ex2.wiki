@@ -20,11 +20,11 @@ the class also uses all the Algorithmis that in class Graph_Algo to show them on
 
 * **public void init(String name)-** initialize a Graph_GUI by .txt file.
 
-* **public void setScale()-**set the scale by considering the rang by min and max points
+* **public void setScale()-** set the scale by considering the rang by min and max points
 
-* **public void drawPoints()-**draw all the point and their keys on the screen.
+* **public void drawPoints()-** draw all the point and their keys on the screen.
 
-* **public void drawEdges()-**draw all the edges and their direction and thier weight on the screen.
+* **public void drawEdges()-** draw all the edges and their direction and thier weight on the screen.
 
 ![heart2Image](https://user-images.githubusercontent.com/57362284/71785445-42fd7580-3008-11ea-84cd-076db8bc0e89.jpeg)
 
