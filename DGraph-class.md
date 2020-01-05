@@ -1,10 +1,20 @@
-**DGraph class** represents a directional weighted graph.this class is the basis of a road-system or communication network in mind - and support a large number of nodes (over 100,000).
+**DGraph class** represents a directional weighted graph.this class is the basis of a road-system or communication network
+
+ in mind - and support a large number of nodes (over 100,000).
+
 In this class we used the **hashmap** data structure.
+
 This data structure is effective because it allows access to an object in a complex o(1).
-**We created 2 hashmap:**.
+
+**We created 2 hashmap:**
+
 HashMap<Integer, node_data> hmN = new HashMap<>();
+
 HashMap<Integer, HashMap<Integer, edge_data>> hmE = new HashMap<>();
-The first one stores vertices in it and access to the vertex is done using a key , the second is storing edges when access to each edge is done by: source vertex key and dest vertex key. the edge will exit from the source vertex.
+
+The first one stores vertices in it and access to the vertex is done using a key , the second is storing edges when access
+
+ to each edge is done by: source vertex key and dest vertex key. the edge will exit from the source vertex.
 
 ***
 
