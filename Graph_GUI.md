@@ -2,8 +2,8 @@ this class draws our graph by using StdDraw and Jfram classes.
 the class also uses all the Algorithmis that in class Graph_Algo to show them on the screen.
 
 **parameters**
-1.** graph graph -** its graph in type DGraph.
-2. **Graph_Algo gAlgo -** graph in type Graph_Algo.
+** graph graph -** its graph in type DGraph.
+**Graph_Algo gAlgo -** graph in type Graph_Algo.
 
 **methodes**:
 
