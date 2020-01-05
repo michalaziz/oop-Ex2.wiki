@@ -1,4 +1,4 @@
-Graph_Algo class represents a "regular" Graph Theory algorithms including this ,methods: 
+Graph_Algo class represents a "regular" Graph Theory algorithms including this methods: 
 
 ***
 
