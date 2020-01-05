@@ -1,6 +1,6 @@
 Node class represent the set of operations applicable on a node (vertex) in a directional weighted graph.
 
-Later in the project we will see how using this class we can create a graph
+Later in the project we will see how using this class we can create a graph.
 
 ***
 
