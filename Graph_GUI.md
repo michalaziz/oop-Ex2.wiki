@@ -6,6 +6,7 @@ the class also uses all the Algorithmis that in class Graph_Algo to show them on
 2. Graph_Algo gAlgo - graph in type Graph_Algo.
 
 **methodes**
+
 * public Graph_Algo get_gAlgo()- return the Graph_Algo parameter that in Grap_GUI class.
 * public graph get_graph() -  return the DGraph parameter that in Grap_GUI class.
 * public Graph_GUI(graph g )- this is the constructor of the Grap_GUI class its initialize the DGraph and than put it the Graph_Algo graph after the constructor paint the graph.
